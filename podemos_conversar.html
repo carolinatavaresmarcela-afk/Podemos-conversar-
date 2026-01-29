@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Transmissão Interestelar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #000000, #0b132b);
+            color: #ffffff;
+            text-align: center;
+            padding-top: 70px;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #a9def9;
+            margin-bottom: 40px;
+        }
+
+        button {
+            display: block;
+            margin: 15px auto;
+            padding: 15px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            width: 340px;
+        }
+
+        .sim {
+            background-color: #2ec4b6;
+            color: black;
+        }
+
+        .odio {
+            background-color: #e63946;
+            color: white;
+        }
+
+        .confortavel {
+            background-color: #ffd166;
+            color: black;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>📡 Transmissão Recebida</h1>
+    <p>Arquivo classificado desde o período Cretáceo</p>
+
+    <h2>Podemos conversar?</h2>
+
+    <button class="sim" onclick="resposta('sim')">
+        ✅ Sim
+    </button>
+
+    <button class="odio" onclick="resposta('odio')">
+        ❌ Não, te odeio, nunca mais me procure
+    </button>
+
+    <button class="confortavel" onclick="resposta('confortavel')">
+        ⚠️ Não, me sinto confortável
+    </button>
+
+    <script>
+        function resposta(opcao) {
+            if (opcao === 'sim') {
+                alert("🛸 Que a Força esteja conosco. Extinção evitada. Podemos conversar.");
+            } else if (opcao === 'odio') {
+                alert("💥 Impacto de meteoro detectado. Comunicação encerrada.");
+            } else {
+                alert("🦖 Espaço respeitado. Algumas espécies sobrevivem melhor assim.");
+            }
+        }
+    </script>
+
+</body>
+</html>
